@@ -1,5 +1,9 @@
 # Dynamic per-token compute allocation in MoE — background research
 
+This brief is Marin-scoped: internal evidence, gate-shaped experiments, and
+the decision context. The platform-independent field survey (ten tracks,
+~200 sources, full design space) is `survey.md` in this directory.
+
 ## Background Research Brief
 
 - Effort / stop rule / date: `high` / stopped when the five survey tracks
